@@ -1,5 +1,5 @@
 # Iris Flower Classification
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muc-Off/CSE303-Mini-Project-Iris/blob/main/CSE303_Mini_Project_Iris.ipynb)
 
 **CSE303 – Statistics for Data Science (Fall 2026), Mini Project**
 Topic: Statistical Data Analysis and Predictive Modeling with Tabular Data
