@@ -1,0 +1,7 @@
+Model,Validation F1
+Logistic Regression,0.9333
+KNN,0.9333
+Decision Tree,0.9333
+Random Forest,0.9666
+Naive Bayes,0.9333
+SVM,0.9333
