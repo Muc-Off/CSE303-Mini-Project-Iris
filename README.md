@@ -75,7 +75,7 @@ All models are far better than the baseline. The selected Random Forest made one
 
 **Option 2: Local computer**
 ```bash
-git clone https://github.com
+git clone https://github.com/Muc-Off/CSE303-Mini-Project-Iris.git
 cd CSE303-Mini-Project-Iris
 pip install -r requirements.txt
 jupyter notebook CSE303_Mini_Project_Iris.ipynb   # then Run > Run All Cells
