@@ -1,9 +1,9 @@
 # Iris Flower Classification
-
-**CSE303 – Statistics for Data Science (Fall 2026), Mini Project**
-Topic: Statistical Data Analysis and Predictive Modeling with Tabular Data
+</br>
+<b> CSE303 – Statistics for Data Science (Fall 2026), Mini Project </b> </br>
+<b>Topic: Statistical Data Analysis and Predictive Modeling with Tabular Data</b></br>
+Instructor: Rafi Hassan Chowdhury, Lecturer</br>
 Department of CSE, East West University
-Instructor: Rafi Hassan Chowdhury, Lecturer
 
 ## Team
 
