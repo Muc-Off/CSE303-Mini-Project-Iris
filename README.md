@@ -1,10 +1,10 @@
 # Iris Flower Classification
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Muc-Off/CSE303-Mini-Project-Iris/blob/main/CSE303_Mini_Project_Iris.ipynb)
 
-**CSE303 – Statistics for Data Science (Fall 2026), Mini Project**
+**CSE303 – Statistics for Data Science (Fall 2026), Mini Project**</br>
 Topic: Statistical Data Analysis and Predictive Modeling with Tabular Data
-Department of CSE, East West University
-Instructor: Rafi Hassan Chowdhury, Lecturer
+
+Instructor: Rafi Hassan Chowdhury, Lecturer,Department of CSE, East West University
 
 ## Team
 
